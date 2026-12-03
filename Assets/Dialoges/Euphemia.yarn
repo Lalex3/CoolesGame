@@ -1,10 +1,40 @@
 ﻿title: Start
 ---
-Euphemia: Ich habe mein Kleid verloren.
+Euphemia: Ich habe mein Brautleid verloren.
+Euphemia: Es ist ein Erinnerungsstück an meine Hochzeit mit Graf Anton Fugger.
 Euphemia: Kannst du mir helfen es zu finden?
 -> Ja
-  Euphemia: Dankkeee
+  Euphemia: Danke!
 -> Nein
-  Euphelia: Sicher?
-Euphemia: Danke!
+  Euphemia: Sicher?
+	<<jump Start>>
+===
+
+
+
+title: quest1
+---
+Euphemia: Und hast du mein Kleid schon gefunden?
+-> Ja
+  <<jump dress>>
+-> Nein
+  Euphemia: Schade...
+===
+
+
+title: dress
+---
+Euphemia: Super! Was ist damit passiert?
+-> Es wurde geschreddert. Ich kann dir leider nur die Fetzen davon geben.
+  Euphemia: Nein! Du musst lügen warum sollte das jemand tun?
+-> Ein Waschbär hat sich ein Haus damit gebaut.
+  Euphemia: Wie Süß.
+  Euphemia: Aber wie sollte der Waschbär an mein Kleid kommen?
+  Euphemia: Komm wieder wenn du die richtige Antwort hast.
+->Es wurde zu einem Messgewand umgenäht.
+  Euphemia: Was?! Mein schönes Kleid!
+  Euphemia: Der schöne Seidenstoff... Er komm etwa aus dem Jahr 1775.
+  Euphemia: Also ungefähr 10 Jahre vor meiner Hochzeit im Jahr 1784.
+  Euphemia: Naja, lässt sich nicht ändern. Wenigstens dient es Weißenhorn auch jetzt noch als Erinnerungsstück an mich.
+  Euphemia: Jetzt kann ich mich in Ruhe aus die bevorstehende Vorführung konzentrieren. Danke! 
 ===
