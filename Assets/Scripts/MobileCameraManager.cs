@@ -1,5 +1,5 @@
-using System.Collections;
-using Unity.VisualScripting;
+//using System.Collections;
+//using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -168,8 +168,8 @@ public class MobileCameraManager : MonoBehaviour
             Debug.Log("permission not granted");
             return;
         }
-        
-        
+
+        Debug.Log("Camera opened!");
     }
 
 
@@ -181,6 +181,6 @@ public class MobileCameraManager : MonoBehaviour
             backCam.Stop();
         }
         SceneManager.LoadScene("MainScene");
-
+        Debug.Log("Back to MainScene");
     }
 }

@@ -1,0 +1,10 @@
+{
+"version":3,
+"commands":[
+{"yarnName":"animation","definitionName":"global::Character.PlayAnimation","fileName":"CoolesGame\\Assets\\Scripts\\Character.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":18,"character":16},"end":{"line":18,"character":29}},"parameters":[{"name":"target","type":"instance","subtype":"Character","isParamsArray":false},{"name":"animationName","isParamsArray":false,"type":"string"}],"documentation":"play the animation for the called name"},
+{"yarnName":"hide","definitionName":"global::Character.HidePortrait","fileName":"CoolesGame\\Assets\\Scripts\\Character.cs","language":"csharp","async":false,"containsErrors":false,"location":{"start":{"line":32,"character":16},"end":{"line":32,"character":28}},"parameters":[{"name":"target","type":"instance","subtype":"Character","isParamsArray":false}]}
+],
+"functions":[
+
+]
+}

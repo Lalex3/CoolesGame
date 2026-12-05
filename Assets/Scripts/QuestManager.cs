@@ -1,10 +1,6 @@
-using System;
-using UnityEditor;
 using UnityEngine;
-using UnityEngine.UI;
-using Yarn;
 using Yarn.Unity;
-using Lean.Touch;
+//using Lean.Touch;
 //using Yarn.Unity.Editor;
 
 public class QuestManager : MonoBehaviour
@@ -17,6 +13,7 @@ public class QuestManager : MonoBehaviour
     }
 
     public Quest[] quests;
+    public PortraitDisplayer portraitDisplayer;
 
     void Start()
     {
@@ -35,7 +32,7 @@ public class QuestManager : MonoBehaviour
 
     [SerializeField] public GameObject ui;
     [SerializeField] public CanvasGroup linePresenter;
-    [SerializeField] CanvasGroup portrait;
+    //[SerializeField] CanvasGroup portrait;
     int tapCount = 0;
  
 
@@ -47,12 +44,10 @@ public class QuestManager : MonoBehaviour
         {   
             ui.SetActive(false);
             linePresenter.blocksRaycasts = true;
-            portrait.alpha = 1f;
             tapCount++;
 
             await dialogueRunner.GetComponent<DialogueRunner>().RunDialogue("Start");
 
-            portrait.alpha = 0f;
             linePresenter.blocksRaycasts = false;
             ui.SetActive(true);
         }
@@ -61,11 +56,10 @@ public class QuestManager : MonoBehaviour
         {
             ui.SetActive(false);
             linePresenter.blocksRaycasts = true;
-            portrait.alpha = 1f;
+;
 
             await dialogueRunner.GetComponent<DialogueRunner>().RunDialogue("quest1");
-
-            portrait.alpha = 0f;
+            portraitDisplayer.HideAll();  
             linePresenter.blocksRaycasts = false;
             ui.SetActive(true);
         }

@@ -1,29 +1,38 @@
 ﻿title: Start
 ---
+<<animation Euphemia Talk>>
 Euphemia: Ich habe mein Brautleid verloren.
 Euphemia: Es ist ein Erinnerungsstück an meine Hochzeit mit Graf Anton Fugger.
 Euphemia: Kannst du mir helfen es zu finden?
+<<animation Euphemia Idle>>
 -> Ja
   Euphemia: Danke!
+  <<hide Euphemia>>
 -> Nein
   Euphemia: Sicher?
 	<<jump Start>>
+
 ===
 
 
 
 title: quest1
 ---
+<<animation Euphemia Talk>>
 Euphemia: Und hast du mein Kleid schon gefunden?
+<<animation Euphemia Idle>>
 -> Ja
   <<jump dress>>
+  <<hide Euphemia>>
 -> Nein
   Euphemia: Schade...
+  <<hide Euphemia>>
 ===
 
 
 title: dress
 ---
+<<animation Euphemia Talk>>
 Euphemia: Super! Was ist damit passiert?
 -> Es wurde geschreddert. Ich kann dir leider nur die Fetzen davon geben.
   Euphemia: Nein! Du musst lügen warum sollte das jemand tun?
@@ -37,4 +46,5 @@ Euphemia: Super! Was ist damit passiert?
   Euphemia: Also ungefähr 10 Jahre vor meiner Hochzeit im Jahr 1784.
   Euphemia: Naja, lässt sich nicht ändern. Wenigstens dient es Weißenhorn auch jetzt noch als Erinnerungsstück an mich.
   Euphemia: Jetzt kann ich mich in Ruhe aus die bevorstehende Vorführung konzentrieren. Danke! 
+<<hide Euphemia>>
 ===
