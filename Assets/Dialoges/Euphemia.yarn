@@ -1,50 +1,125 @@
-﻿title: Start
+title: Euphemia_Variables
 ---
-<<animation Euphemia Talk>>
-Euphemia: Ich habe mein Brautleid verloren.
-Euphemia: Es ist ein Erinnerungsstück an meine Hochzeit mit Graf Anton Fugger.
-Euphemia: Kannst du mir helfen es zu finden?
-<<animation Euphemia Idle>>
--> Ja
-  Euphemia: Danke!
-  <<hide Euphemia>>
--> Nein
-  Euphemia: Sicher?
-	<<jump Start>>
-
+<<declare $EuphemiaTalked = false>>
+<<declare $EuphemiaAccepted = false>>
+<<declare $EuphemiaScanned = false>>
+<<declare $EuphemiaFinished = false>>
+<<declare $EuphemiaAnswered = false>>
 ===
 
-
-
-title: quest1
+title: Euphemia_Start
 ---
 <<animation Euphemia Talk>>
-Euphemia: Und hast du mein Kleid schon gefunden?
-<<animation Euphemia Idle>>
--> Ja
-  <<jump dress>>
-  <<hide Euphemia>>
--> Nein
-  Euphemia: Schade...
-  <<hide Euphemia>>
+<<if $EuphemiaFinished == true>>
+  <<jump Euphemia_Ende>>
+<<elseif $EuphemiaScanned == true && $EuphemiaAnswered == true>> 
+  <<jump Euphemia_Frage2>>
+<<elseif $EuphemiaScanned == true && $EuphemiaAnswered == false>> 
+  <<jump Euphemia_Frage1>>
+<<elseif $EuphemiaTalked == true && $EuphemiaAccepted == false>>
+  <<jump Euphemia_Talked>>
+<<elseif $EuphemiaTalked == true && $EuphemiaAccepted == true>>
+  <<jump Euphemia_Accepted>>
+<<else>>
+  Euphemia: Ach herrje! Wo ist es denn nur? Huch? Wer bist du denn? Wie ein Diener siehst du jedenfalls nicht aus. 
+  Euphemia: Schade aber auch, denn dann müsste ich mir nicht weiter selbst die Hände schmutzig machen.
+  Euphemia: Ich heiße Maria Euphemia Walburga zu Fugger-Babenhausen und gehöre der edlen Familie Fugger an. 
+  Euphemia: Meines Zeichens bin ich die Gräfin der wunderschönen Stadt Weißenhorn!
+  Euphemia: Doch mir genügt es auch, wenn du mich einfach Gräfin Euphemia nennst. 
+  Euphemia: Nachdem mein Mann Joseph Fugger früh verstab, übernahm ich seine Pflichten und habe diese wunderbar gemeistert würde ich meinen!
+  Euphemia: Ich weiß, du möchtest am liebsten noch mehr über mich erfahren, doch dafür ist jetzt keine Zeit. Mein Brautkleid ist verschwunden! 
+  Euphemia: Oh weh… mein wunderschönes Brautkleid. Wo ist es nur? Ich war schon länger nicht mehr hier und nun kann ich es nicht mehr finden.
+  Euphemia: Bitte! Ich brauche deine Hilfe. Du wirst doch die Bitte einer so anmutigen Gräfin nicht ausschlagen, habe ich recht? 
+  Euphemia: Bitte suche nach meinem Brautkleid und scanne es ein!
+  <<animation Euphemia Idle>>
+  -> Natürlich helfe ich!
+    Euphemia: Ach, das ist herzallerliebst. Doch nun spute dich und finde mein Brautkleid!
+    <<set $EuphemiaAccepted to true>>
+    <<set $EuphemiaTalked to true>>
+  -> Leider geht das nicht.
+    Euphemia: Ja ist das denn zu glauben? Du kannst es dir ja nochmal überlegen und ich warte hier.
+    <<set $EuphemiaTalked to true>>
+<<endif>>
 ===
 
-
-title: dress
+title: Euphemia_Talked
 ---
 <<animation Euphemia Talk>>
-Euphemia: Super! Was ist damit passiert?
--> Es wurde geschreddert. Ich kann dir leider nur die Fetzen davon geben.
-  Euphemia: Nein! Du musst lügen warum sollte das jemand tun?
--> Ein Waschbär hat sich ein Haus damit gebaut.
-  Euphemia: Wie Süß.
-  Euphemia: Aber wie sollte der Waschbär an mein Kleid kommen?
-  Euphemia: Komm wieder wenn du die richtige Antwort hast.
-->Es wurde zu einem Messgewand umgenäht.
-  Euphemia: Was?! Mein schönes Kleid!
-  Euphemia: Der schöne Seidenstoff... Er komm etwa aus dem Jahr 1775.
-  Euphemia: Also ungefähr 10 Jahre vor meiner Hochzeit im Jahr 1784.
-  Euphemia: Naja, lässt sich nicht ändern. Wenigstens dient es Weißenhorn auch jetzt noch als Erinnerungsstück an mich.
-  Euphemia: Jetzt kann ich mich in Ruhe aus die bevorstehende Vorführung konzentrieren. Danke! 
-<<hide Euphemia>>
+Euphemia: Ich wusste, dass du zu mir zurückkehren wirst. Meinem Liebreiz kann letztlich doch niemand widerstehen. 
+Euphemia: Doch warte erst, bis ich mein wunderschönes Brautkleid trage. Bitte suche es und scanne es ein!
+<<animation Euphemia Idle>>
+  -> Natürlich helfe ich!
+    <<set $EuphemiaAccepted = true>>
+    Euphemia: Ach, das ist herzallerliebst. Doch nun spute dich und finde mein Brautkleid!
+  -> Leider geht das nicht.
+    Euphemia: Ja ist das denn zu glauben? Du kannst es dir ja nochmal überlegen und ich warte hier.
+===
+
+title: Euphemia_Accepted
+---
+<<animation Euphemia Talk>>
+Euphemia: Da bist du ja wieder. Hast du denn mein Brautkleid schon gefunden? 
+Euphemia: Es befindet sich sicherlich an einem Ort, wo man es wunderbar betrachten kann.
+===
+
+title: Euphemia_Frage1
+---
+<<animation Euphemia Talk>>
+Euphemia: Tatsächlich, da ist es ja! Doch was ist nur damit geschehen? 
+Euphemia: Die wunderschönen Blatt- und Blütenmotive kann ich noch erkennen, doch es wurde umgearbeitet! 
+Euphemia: Es ist so schön wie zuvor, doch das ist nicht mehr mein Brautkleid. Warum nur? Was ist mit meinem Brautkleid geschehen?
+<<animation Euphemia Idle>>
+  -> Dein Brautkleid wurde in ein Messgewand umgearbeitet.
+    <<set $EuphemiaAnswered = true>>
+    <<jump Euphemia_Frage2>>
+  -> Dein Brautkleid wurde für eine andere Gräfin umgearbeitet.
+    <<jump Euphemia_FalscheAntwort>>
+  -> Dein Brautkleid wurde gestohlen und anschließend verändert.
+    <<jump Euphemia_FalscheAntwort>>
+===
+
+title: Euphemia_Frage2
+---
+<<animation Euphemia Talk>>
+Euphemia: Es wurde in ein Messgewand umgenäht? Das kann doch nicht sein. Wer hat es gewagt mein schönes Brautkleid zu verändern! Und was soll überhaupt ein Messgewand sein?
+<<animation Euphemia Idle>>
+  -> Ein Messgewand wurde als Ausrüstung für Köche genutzt.
+    <<jump Euphemia_FalscheAntwort>>
+  -> Es wurde lange Zeit von Pfarrern als Hochzeitsgewand getragen.
+    <<set $EuphemiaFinished = true>>
+    Euphemia: Ist das wahr? Es wurde also von Pfarrern auf Hochzeiten getragen. 
+    Euphemia: Das bedeutet also, dass mein wunderschönes Kleid viele weitere Hochzeiten meiner geliebten Weißenhorner Bürger miterleben durfte? Ich verstehe.
+    Euphemia: Das ist wirklich herzallerliebst. Nachdem ich das nun weiß bin ich sogar froh darüber, dass mein Brautkleid in ein Messgewand umfunktioniert wurde.
+    Euphemia: Noch dazu gilt mein Kleid als Symbol der Verbundenheit der Weißenhorner zu mir!
+    Euphemia: Das freut mich sehr und wärmt mein Herz. Ich denke es ist nun Zeit, dass ich zu dem Puppenspieler zurückkehre.
+    Euphemia: Wenn du mit mir sprechen möchtest, dann besuche mich doch in meinem Puppenhaus!
+    Euphemia: Ach, du möchtest wissen wo sich die anderen Puppen aufhalten? 
+    Euphemia: Na da kann ich dir helfen. Doch ich kenne ihre Verstecke nicht genau. Doch ich zweifle nicht daran, dass du auch sie finden wirst.
+  -> Das Messgewand diente als Maßstab, um Kleidung herzustellen.
+    <<jump Euphemia_FalscheAntwort>>
+===
+
+title: Euphemia_FalscheAntwort
+---
+<<animation Euphemia Talk>>
+Euphemia: Bist du dir sicher? Das glaube ich nicht.
+===
+
+title: Euphemia_Ende
+---
+<<animation Euphemia Talk>>
+Euphemia: Ach, da bist du ja wieder. Es freut mich sehr, dich wiederzusehen. 
+Euphemia: Das Puppentheater steht kurz bevor, doch als Gräfin lasse ich mich davon nicht aus der Ruhe bringen. 
+Euphemia: Ich musste schon wesentlich aufreibendere Prüfungen über mich ergehen lassen. Du möchtest doch mit Sicherheit mehr darüber erfahren.
+Euphemia: Einst da musste ich mich gegen einen französischen General behaupten! Das war damals zur Zeit des ersten Koalitionskrieges. 
+Euphemia: Der General Moreau brachte über 8000 Männer mit sich und sogar einige Reiter zählten zu seiner Armee!
+Euphemia: Meine Bürger hatten große Angst vor Plünderungen durch die Franzosen, doch das konnte ich unter keinen Umständen zulassen. 
+Euphemia: Ich stellte mich dem General entgegen und konnte ihn davon überzeugen, die Plünderungen zu unterlassen.
+Euphemia: Stattdessen mussten wir zahlreiche Abgaben in Form von Lebensmitteln, Kleidung und natürlich auch Gulden entrichten.
+Euphemia: Doch mir gelang es, das schlimmste zu verhindern und meine Bürger vor der Plünderung zu bewahren!
+Euphemia: Doch damit war der Ärger mit den Franzosen noch nicht zu überstanden. Im Jahre 1800 mussten wir uns vor ganzen drei Generälen fürchten.
+Euphemia: Alles stattliche Männer, doch auch sie drohten mit einer Plünderung meines schönen Weißenhorns.
+Euphemia: Der General Jean Victor Tharraeau erdreistete sich und sperrte mich und mein Brüderchen für einige Zeit ein und bedrohte die Stadt mit seinen Soldaten.
+Euphemia: Doch glücklicherweise zogen sie nach einiger Zeit ab und so gelang es uns mit allen drei Generälen zurechtzukommen.
+Euphemia: Dadurch konnte Weißenhorn einer Plünderung oder gar Zerstörung entgehen. 
 ===
