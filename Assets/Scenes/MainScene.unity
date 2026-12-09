@@ -4004,7 +4004,7 @@ MonoBehaviour:
   dialoguePresenters:
   - {fileID: 2958262986922839064}
   - {fileID: 8020628926442158588}
-  - {fileID: 3859336322848136317}
+  - {fileID: 0}
   verboseLogging: 1
   autoStart: 0
   startNode: Start
