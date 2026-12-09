@@ -96,6 +96,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: 0f563412764a5cc48985164be9b61f88, type: 2}
+    - target: {fileID: 8080085959787217397, guid: 01c3ea154626774429b5d246324ff045, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -6781018312951358359, guid: 888d50e8a70c50b48ae33f1028cf5a07, type: 3}
     - target: {fileID: 8164603275360451015, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_Name
       value: JakobPortrait

@@ -96,6 +96,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: 554bbf0feaa584644865256b4063fc16, type: 2}
+    - target: {fileID: 8080085959787217397, guid: 01c3ea154626774429b5d246324ff045, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 8375534633820680055, guid: 7fb8c4607db6ec24c801ac02fb72359c, type: 3}
     - target: {fileID: 8164603275360451015, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_Name
       value: PuppetMasterPortrait

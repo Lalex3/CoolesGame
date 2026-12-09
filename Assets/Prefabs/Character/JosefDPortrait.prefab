@@ -96,6 +96,10 @@ PrefabInstance:
       propertyPath: m_Controller
       value: 
       objectReference: {fileID: 9100000, guid: ce4aaa9ffacf3474da82a706697216ac, type: 2}
+    - target: {fileID: 8080085959787217397, guid: 01c3ea154626774429b5d246324ff045, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3081744420342513262, guid: 5596135bc6e8afe4ca5007f8c7fc31ae, type: 3}
     - target: {fileID: 8164603275360451015, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_Name
       value: JosefDPortrait
