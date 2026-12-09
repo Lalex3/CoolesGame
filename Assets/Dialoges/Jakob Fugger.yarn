@@ -1,0 +1,121 @@
+title: Fugger_Variables
+---
+<<declare $FuggerTalked = false>>
+<<declare $FuggerAccepted = false>>
+<<declare $FuggerScanned = false>>
+<<declare $FuggerAnswered = false>>
+<<declare $FuggerFinished = false>>
+===
+
+title: Fugger_Start
+---
+<<if $FuggerFinished == true>>
+  <<jump Fugger_Ende>>
+<<elseif $FuggerScanned == true && $FuggerAnswered == true>> 
+  <<jump Fugger_Frage2>>
+<<elseif $FuggerScanned == true && $FuggerAnswered == false>> 
+  <<jump Fugger_Frage1>>
+<<elseif $FuggerTalked == true && $FuggerAccepted == false>>
+  <<jump Fugger_Talked>>
+<<elseif $FuggerTalked == true && $FuggerAccepted == true>>
+  <<jump Fugger_Accepted>>
+<<else>>
+  Jakob Fugger: Na, wen haben wir denn da? Einen Besucher, wie mir scheint. Nun, dann komm ruhig näher. Ich habe schon mit wesentlich wichtigeren Persönlichkeiten verhandelt!
+  Jakob Fugger: Mein Name ist Jakob Fugger. Kaufmann, Bankier und Unternehmer. Manche nennen mich auch Jakob den Reichen. 
+  Jakob Fugger: Ein Name, der durchaus seine Berechtigung hat, wenn ich das so sagen darf.
+  Jakob Fugger: Ich hoffe, du hast schon einmal von meiner Familie gehört. Die Fugger! Ein Name, der in den bedeutendsten Handelsgeschäften Europas Gewicht hat.
+  Jakob Fugger: Doch genug von mir. Obwohl, über meine Erfolge könnte ich dir natürlich noch so einiges erzählen.
+  Jakob Fugger: Ich habe allerdings ein Problem. Der Puppenspieler erwartet mich, doch zuvor möchte ich mich vergewissern, dass es meiner Familie nach meiner Zeit gut ergangen ist.
+  Jakob Fugger: Schließlich habe ich einiges dafür getan, dass unser Name in Weißenhorn noch lange in Erinnerung bleibt!
+  Jakob Fugger: Doch wo ist nur mein Stadtbuch geblieben? Es müsste sich hier irgendwo befinden.
+  Jakob Fugger: Wenn du mir helfen möchtest, dann suche das Stadtbuch von Weißenhorn und scanne es ein. 
+  Jakob Fugger: Natürlich werde ich dich reichlich für deine Mühen entlohnen. Mit ausgezeichneten Geschichten über mich!
+    -> Selbstverständlich helfe ich Euch!
+      Jakob Fugger: Ausgezeichnet! Ich wusste doch, dass sich mit dir vernünftig verhandeln lässt.
+      Jakob Fugger: Nun, dann mach dich an die Arbeit. Ich erwarte, dass du das Stadtbuch findest!
+      <<set $FuggerAccepted = true>>
+      <<set $FuggerTalked = true>>
+    -> Leider habe ich dafür keine Zeit.
+      Jakob Fugger: Keine Zeit? Hm. Nun, jeder hat seine Prioritäten. Aber ich versichere dir, dass es sich lohnen wird, mir zu helfen.
+      Jakob Fugger: Überlege es dir noch einmal. Ein Geschäft mit mir auszuschlagen, ist selten eine kluge Entscheidung.
+      <<set $FuggerTalked = true>>
+<<endif>>
+===
+
+title: Fugger_Talked
+---
+Jakob Fugger: Ah, da bist du ja wieder! Ich wusste doch, dass du noch zur Vernunft kommen würdest.
+Jakob Fugger: Also, hast du dich dazu entschieden, mir bei der Suche nach dem Stadtbuch zu helfen?
+  -> Selbstverständlich helfe ich Euch!
+    Jakob Fugger: Jakob Fugger: Ausgezeichnet! Ich wusste doch, dass sich mit dir vernünftig verhandeln lässt.
+    Jakob Fugger: Nun, dann mach dich an die Arbeit. Ich erwarte, dass du das Stadtbuch findest!
+    <<set $FuggerAccepted = true>>
+-> Leider habe ich dafür keine Zeit.
+    Jakob Fugger: Wie schade. Dabei hätte sich diese Gelegenheit durchaus für dich ausgezahlt. Nun gut, ich werde hier warten.
+===
+
+title: Fugger_Accepted
+---
+Jakob Fugger: Da bist du ja wieder. Hast du mein Stadtbuch bereits gefunden?
+Jakob Fugger: Es ist ein wichtiges Stück Geschichte. Darin sind viele Informationen zu meiner Stadt Weißenhorn festgehalten!
+Jakob Fugger: Also, worauf wartest du noch? Finde das Stadtbuch und scanne es ein!
+===
+
+title: Fugger_Frage1
+---
+Jakob Fugger: Ah! Da ist es ja! Mein gutes Stadtbuch. Ich wusste doch, dass es sich lohnt, auf die Hilfe anderer zu setzen.
+Jakob Fugger: Nun möchte ich aber sicher gehen, dass du verstanden hast, wie meine Familie überhaupt an die Herrschaft über Weißenhorn gelangte.
+Jakob Fugger: Also, pass gut auf. Wie bin ich in den Besitz von Weißenhorn gelangt?
+  -> Jakob Fugger eroberte Weißenhorn und erhielt dadurch die Grafschaft Kirchberg und die Herrschaft über die Stadt.
+    <<jump Fugger_FalscheAntwort>>
+  -> Kaiser Maximilian I. lieh sich 70.000 Gulden von Jakob Fugger. Als Sicherheit erhielt er 1507 die Herrschaft über Weißenhorn und die Grafschaft Kirchberg.
+    <<set $FuggerAnswered = true>>
+    <<jump Fugger_Frage2>>
+  -> Jakob Fugger heiratete in die Familie Kirchberg ein und erhielt dadurch die Grafschaft und die Herrschaft über Weißenhorn.
+    <<jump Fugger_FalscheAntwort>>
+===
+
+title: Fugger_Frage2
+---
+Jakob Fugger: Ganz richtig! Kaiser Maximilian I. hatte sich eine beträchtliche Summe von mir geliehen. 70.000 Gulden, um genau zu sein!
+Jakob Fugger: Und wie man so schön sagt: Gute Geschäfte wollen abgesichert sein. So erhielt ich 1507 die Herrschaft über Weißenhorn und die Grafschaft Kirchberg.
+Jakob Fugger: Doch was passierte nach meiner Zeit? Welchen Einfluss konnten meine Nachfahren auf Weißenhorn ausüben?
+Jakob Fugger: Wie lange herrschte meine Familie Fugger über Weißenhorn? Solange ich das nicht weiß kann ich unmöglich zum Puppenspieler zurückkehren.
+  -> Die Familie Fugger erhielt 1507 die Herrschaft über Weißenhorn und behielt diese bis 1806. Das sind beinahe 300 Jahre!
+    <<set $FuggerFinished = true>>
+    Jakob Fugger: Ganze 300 Jahre? Stimmt das denn auch? Ich bin wirklich überrascht.
+    Jakob Fugger: Natürlich wusste ich, dass meine Nachkommen nur großartige Menschen sein konnten, denn das Blut der Fugger ist stark.
+    Jakob Fugger: Das heißt meine Familie prägte Weißenhorn beträchtlich. Eine großartige Leistung, findest du nicht auch?
+    Jakob Fugger: Ich muss zugeben, dass mich diese Nachricht durchaus zufriedenstellt. 
+    Jakob Fugger: Nun gut, ich denke, ich habe dich lange genug aufgehalten. Es wird Zeit, dass ich zum Puppenspieler zurückkehre.
+    Jakob Fugger: Doch deine Belohnung habe ich nicht vergessen. Kehre zu mir zurück und ich erzähle dir mehr über mich und meine Familie!
+    Jakob Fugger: Besuche mich doch in meinem Puppenhaus. Und vergiss nicht: Gute Geschäfte beruhen auf guten Entscheidungen!
+  -> Die Familie Fugger erhielt 1507 die Herrschaft über Weißenhorn, konnte diese aber nur für etwa 10 Jahre halten.
+    Jakob Fugger: Das kann nicht sein. Alleine mein Vertrag mit dem Kaiser versicherte mir eine längere Herrschaft! 
+    Jakob Fugger: Das glaube ich dir nicht. Bitte begebe dich noch einmal auf die Suche nach der richtigen Antwort!
+  -> Die Familie Fugger erhielt 1617 die Herrschaft über Weißenhorn und hielt diese bis 1732, also für mehr als 100 Jahre.
+    Jakob Fugger: Das ist eine beträchtliche Zeitspanne. Jedoch scheint mir, dass unser Einfluss noch viel größer war, wenn ich mich hier so umsehe.
+    Jakob Fugger: Bist du dir sicher, dass wir nicht sogar noch länger herrschten? Bitte sehe dich noch einmal ganz genau um.
+===
+
+title: Fugger_FalscheAntwort
+---
+Jakob Fugger: Was? Das soll deine Antwort sein? Ich versichere dir, dass meine geschäftlichen Erfolge ganz andere Gründe hatten!
+Jakob Fugger: Denk noch einmal darüber nach. Es war schließlich kein gewöhnliches Geschäft, das mir die Herrschaft über Weißenhorn einbrachte.
+===
+
+title: Fugger_Ende
+---
+Jakob Fugger: Ah, da bist du ja wieder! Es freut mich, dich erneut zu sehen.
+Jakob Fugger: Das Puppenspiel rückt näher. Ich bin gespannt, welche Geschichten die anderen Figuren zu erzählen haben.
+Jakob Fugger: Doch eines kann ich dir versichern: An meinen geschäftlichen Erfolgen wird so schnell niemand vorbeikommen!
+Jakob Fugger: Meine Nachkommen haben also dafür gesorgt, dass unser Name und unser Einfluss noch lange Bestand hatten.
+Jakob Fugger: Durch den Erwerb von Weißenhorn konnte meine Familie nicht nur ihren Grundbesitz erweitern, sondern auch erheblich an politischem Einfluss gewinnen. 
+Jakob Fugger: Der Kaiser selbst wusste schließlich, mit wem er Geschäfte zu machen hatte!
+Jakob Fugger: Und wenn du dich heute in Weißenhorn umsiehst, wirst du sogar noch Spuren meiner Familie entdecken können. 
+Jakob Fugger: Das heutige Rathaus? Einst diente es meiner Familie als Schloss!
+Jakob Fugger: Zugegeben, ich habe mich nicht dauerhaft in Weißenhorn aufgehalten. Meine Geschäfte führten mich an viele verschiedene Orte.
+Jakob Fugger: Doch meine Erben und Nachkommen haben die Stadt über Generationen hinweg geprägt.
+Jakob Fugger: Fast 300 Jahre! Das muss man sich erst einmal auf der Zunge zergehen lassen.
+Jakob Fugger: Nun, ich möchte dich nicht länger aufhalten. Vielleicht sehen wir uns ja noch einmal. Bis dahin!
+===

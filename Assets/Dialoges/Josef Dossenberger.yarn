@@ -1,0 +1,126 @@
+title: Architekt_Variables
+---
+<<declare $ArchitektTalked = false>>
+<<declare $ArchitektAccepted = false>>
+<<declare $ArchitektScanned = false>>
+<<declare $ArchitektFinished = false>>
+<<declare $ArchitektAnswered = false>>
+===
+
+title: Architekt_Start
+---
+<<if $ArchitektFinished == true>>
+  <<jump Architekt_Ende>>
+<<elseif $ArchitektScanned == true && $ArchitektAnswered == true>> 
+  <<jump Architekt_Frage2>>
+<<elseif $ArchitektScanned == true && $ArchitektAnswered == false>> 
+  <<jump Architekt_Frage1>>
+<<elseif $ArchitektTalked == true && $ArchitektAccepted == false>>
+  <<jump Architekt_Talked>>
+<<elseif $ArchitektTalked == true && $ArchitektAccepted == true>>
+  <<jump Architekt_Accepted>>
+<<else>>
+  Josef Dossenberger: Hm? Wer bist du denn? Ein Besucher? Nun gut, dann halte dich bitte kurz. Ich habe noch einiges zu erledigen.
+  Josef Dossenberger: Josef Dossenberger. Baumeister.
+  Josef Dossenberger: Ich beschäftige mich hauptsächlich mit dem Entwerfen und Planen von Gebäuden. Und zwar richtig. 
+  Josef Dossenberger: Ein Gebäude muss schließlich durchdacht sein, bevor auch nur der erste Stein gesetzt wird.
+  Josef Dossenberger: Aber genug davon. Ich habe ein Problem.
+  Josef Dossenberger: Ich war lange nicht mehr hier und nun sehe ich, dass sich einiges verändert hat.
+  Josef Dossenberger: Ich möchte wissen, was aus meinem Bauwerk geworden ist und auch, wie sich die Stadt verändert hat.
+  Josef Dossenberger: Wenn du mir helfen möchtest, suche das große Stadtmodell von Weißenhorn und scanne es ein, damit ich einen Überblick bekomme.
+  -> Natürlich helfe ich Ihnen!
+    Josef Dossenberger: Gut. Dann verschwenden wir keine weitere Zeit.
+    Josef Dossenberger: Suche das Stadtmodell und scanne es ein. Ich möchte wissen, was aus meinem Entwurf geworden ist.
+    <<set $ArchitektAccepted = true>>
+    <<set $ArchitektTalked = true>>
+  -> Leider habe ich keine Zeit dafür.
+    Josef Dossenberger: Keine Zeit? Hm. Nun, dann muss ich wohl warten.
+    Josef Dossenberger: Falls du es dir anders überlegst, findest du mich hier.
+    <<set $ArchitektTalked = true>>
+<<endif>>
+===
+
+title: Architekt_Talked
+---
+Josef Dossenberger: Ah, du bist wieder da. Hast du dich inzwischen entschieden?
+Josef Dossenberger: Ich würde wirklich gerne erfahren, was aus Weißenhorn geworden ist. Also, kannst du mir helfen?
+  -> Natürlich helfe ich Euch!
+    <<set $ArchitektAccepted = true>>
+    Josef Dossenberger: Gut. Dann suche das große Stadtmodell und scanne es ein. Ich bin gespannt, was du herausfindest.
+  -> Leider habe ich keine Zeit dafür.
+    Josef Dossenberger: Schade. Dann werde ich mich wohl noch etwas gedulden müssen.
+===
+
+title: Architekt_Accepted
+---
+Josef Dossenberger: Da bist du ja wieder. Hast du das Stadtmodell bereits gefunden?
+Josef Dossenberger: Es sollte einen guten Überblick über die Stadt geben. Also, worauf wartest du? Suche das Modell und scanne es ein!
+===
+
+title: Architekt_Frage1
+---
+Josef Dossenberger: Ah, das Stadtmodell. Sehr gut. Endlich kann ich mir einen Überblick verschaffen.
+Josef Dossenberger: Weißenhorn hat sich durchaus verändert. Doch ich erkenne noch einige der alten Strukturen. Besonders die Altstadt ist interessant.
+Josef Dossenberger: Die ehemalige Ringmauer lässt sich in ihrer Struktur noch heute erkennen.
+Josef Dossenberger: Aber nun zu meinem eigentlichen Anliegen. Ich möchte wissen, ob du dich mit meiner Arbeit beschäftigt hast.
+Josef Dossenberger: Welches Gebäude habe ich in Weißenhorn zu verantworten?
+  -> Ihr habt das alte Schloss entworfen, welches heute als neues Rathaus verwendet wird.
+    <<jump Architekt_FalscheAntwort1>>
+  -> Ihr habt das Woll- und Waaghaus entworfen.
+    <<jump Architekt_FalscheAntwort1>>
+  -> Ihr habt den Neubau des Alten Rathauses am Kirchplatz entworfen.
+    Josef Dossenberger: Richtig. Der Neubau des Alten Rathauses am Kirchplatz! Das Gebäude wurde 1761 und 1762 nach meinen Plänen umgebaut.
+    Josef Dossenberger: Ursprünglich wurde ich damit beauftragt, das bestehende Gebäude zu begutachten und einen Entwurf anzufertigen. 
+    Josef Dossenberger: Letztendlich entschied man sich jedoch für einen vollständigen Neubau.
+    Josef Dossenberger: Ein dreigeschossiges Gebäude, das teilweise sogar über die alte Stadtmauer hinausragte. 
+    Josef Dossenberger: Eine durchaus anspruchsvolle Planung, wenn ich das sagen darf.
+    <<jump Architekt_Frage2>>
+
+title: Architekt_Frage2
+---
+Josef Dossenberger: Eine Sache beschäftigt mich noch. Hier in Weißenhorn hat sich so viel verändert. Was ist nur aus meinem schönen Bauwerk geworden?
+Josef Dossenberger: Gibt es heute noch alte Bestandteile des Alten Rathauses?
+  -> Das Alte Rathaus wurde vollständig renoviert und umgebaut.
+    <<jump Architekt_FalscheAntwort2>>
+  -> Das Alte Rathaus steht unter Denkmalschutz und innerhalb des Museums werden Bestandteile der alten Gebäude erhalten.
+    <<set $ArchitektFinished = true>>
+    Josef Dossenberger: Tatsächlich? Das ist erfreulich. Dann hat man sich also die Mühe gemacht, die Geschichte des Gebäudes zu bewahren.
+    Josef Dossenberger: Das Alte Rathaus steht unter Denkmalschutz und soll künftig Teil des neuen Museumsensembles werden. 
+    Josef Dossenberger: Es ist gut zu wissen, dass man nicht einfach alles Alte entfernt, um Platz für Neues zu schaffen.
+    Josef Dossenberger: Schließlich steckt in jedem historischen Gebäude ein Stück Handwerkskunst und Geschichte. Das sollte man nicht leichtfertig aufgeben.
+    Josef Dossenberger: Gerade die Altstadt von Weißenhorn ist ein gutes Beispiel dafür. Der mittelalterliche Stadtkern steht als ganzes Ensemble unter Denkmalschutz. 
+    Josef Dossenberger: Selbst die Struktur der ehemaligen Ringmauer lässt sich noch heute nachvollziehen.
+    Josef Dossenberger: Ich muss zugeben, dass mich diese Entwicklung zufriedenstellt. Auch wenn sich die Stadt verändert, scheint man ihren historischen Charakter bewahren zu wollen.
+    Josef Dossenberger: Nun, dann wird es wohl Zeit für mich, zum Puppenspieler zurückzukehren.
+    Josef Dossenberger: Kehre gerne jederzeit zu mir zurück. Dann kann ich dir noch mehr über meine Arbeit erzählen.
+  -> Nur der Grundriss des Alten Rathauses besteht noch.
+    <<jump Architekt_FalscheAntwort2>>
+===
+
+title: Architekt_FalscheAntwort1
+---
+Josef Dossenberger: Nein, das ist nicht richtig.
+Josef Dossenberger: Ich würde dir empfehlen, dir das Gebäude noch einmal genauer anzusehen. Schließlich sollte man wissen, worüber man spricht, bevor man eine Behauptung aufstellt.
+Josef Dossenberger: Versuche es noch einmal.
+===
+
+title: Architekt_FalscheAntwort2
+---
+Josef Dossenberger: Hm. Das stimmt so nicht ganz.
+Josef Dossenberger: Es wäre doch schade, wenn man ein historisches Gebäude einfach seiner ursprünglichen Bestandteile berauben würde.
+Josef Dossenberger: Denk noch einmal darüber nach. Die Erhaltung historischer Bausubstanz ist schließlich eine wichtige Angelegenheit.
+===
+
+title: Architekt_Ende
+---
+Josef Dossenberger: Ich wusste, dass du noch einmal zu mir zurückkehren wirst. 
+Josef Dossenberger: Nun möchte ich dir noch etwas über meine Arbeit erzählen. Schließlich sollst du verstehen, was gute Architektur ausmacht
+Josef Dossenberger: Ich war ein Vertreter des Rokoko und des Frühklassizismus. Zwei Kunstrichtungen, die sich durchaus unterscheiden.
+Josef Dossenberger: Das Rokoko zeichnet sich durch verspielte Formen, Verzierungen und eine gewisse Leichtigkeit aus. 
+Josef Dossenberger: Der Frühklassizismus hingegen orientiert sich stärker an der klaren Formensprache der Antike. Symmetrie und Ordnung spielen dabei eine wichtige Rolle.
+Josef Dossenberger: Als Baumeister muss man die unterschiedlichen Stile verstehen und wissen, wie man sie sinnvoll einsetzt.
+Josef Dossenberger: Wenn du dir das Alte Rathaus einmal genauer ansiehst, kannst du vielleicht einige dieser gestalterischen Entscheidungen nachvollziehen.
+Josef Dossenberger: Es freut mich, dass du dich so sehr für die Architektur interessierst.
+Josef Dossenberger: Denk immer daran: Ein gutes Gebäude entsteht nicht zufällig. Es braucht eine durchdachte Planung, handwerkliches Können und ein Verständnis für seine Umgebung.
+Josef Dossenberger: Nun, ich möchte dich nicht länger aufhalten. Vielleicht sehen wir uns später noch einmal. Bis dahin!
+===
