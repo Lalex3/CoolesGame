@@ -185,8 +185,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -7948075831163501092, guid: fdfd2871da777204b874a3e7b7ddf67b, type: 3}
-  m_Color: {r: 0.9169811, g: 0.7884143, b: 0.2197294, a: 1}
+  m_Sprite: {fileID: -7948652842058414660, guid: f8f022025eabeab44b60f6a23c527e9a, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1396,8 +1396,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -7948075831163501092, guid: fdfd2871da777204b874a3e7b7ddf67b, type: 3}
-  m_Color: {r: 0.059558433, g: 0.90188676, b: 0.42029423, a: 1}
+  m_Sprite: {fileID: 48236568360986047, guid: 878180bf30d8ce649a80d199262b9143, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -2089,8 +2089,8 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -7948075831163501092, guid: fdfd2871da777204b874a3e7b7ddf67b, type: 3}
-  m_Color: {r: 0, g: 0.5704757, b: 0.98490566, a: 1}
+  m_Sprite: {fileID: 7322597077930654478, guid: 190d0c3fd16339b4291383c852159ec8, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
