@@ -1,31 +1,31 @@
 fileFormatVersion: 2
-guid: 227d85fe935151a4cae1dfc2383f4b77
+guid: 2b700ac5ac217e74a909d8c9c821102b
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -1580057846790951684
-    second: EuphemiaTalkingSpriteSheet_0
+      213: 3989241942901359665
+    second: EuphemiaAnimationTalkingSpriteSheet_0
   - first:
-      213: 8128849356130934165
-    second: EuphemiaTalkingSpriteSheet_1
+      213: 2159117605693259198
+    second: EuphemiaAnimationTalkingSpriteSheet_1
   - first:
-      213: -3214065089411523978
-    second: EuphemiaTalkingSpriteSheet_2
+      213: -2179264446759393741
+    second: EuphemiaAnimationTalkingSpriteSheet_2
   - first:
-      213: 394594888436248444
-    second: EuphemiaTalkingSpriteSheet_3
+      213: 224507661565461907
+    second: EuphemiaAnimationTalkingSpriteSheet_3
   - first:
-      213: -8566116181664800897
-    second: EuphemiaTalkingSpriteSheet_4
+      213: 1369941924307493982
+    second: EuphemiaAnimationTalkingSpriteSheet_4
   - first:
-      213: -6379141716218166756
-    second: EuphemiaTalkingSpriteSheet_5
+      213: -462432826299654721
+    second: EuphemiaAnimationTalkingSpriteSheet_5
   - first:
-      213: 8857164064183231480
-    second: EuphemiaTalkingSpriteSheet_6
+      213: 6748048115634187150
+    second: EuphemiaAnimationTalkingSpriteSheet_6
   - first:
-      213: -8519694391413690323
-    second: EuphemiaTalkingSpriteSheet_7
+      213: 1206199785686709110
+    second: EuphemiaAnimationTalkingSpriteSheet_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -149,7 +149,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: EuphemiaTalkingSpriteSheet_0
+      name: EuphemiaAnimationTalkingSpriteSheet_0
       rect:
         serializedVersion: 2
         x: 0
@@ -164,14 +164,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: cfce47582c1821ae0800000000000000
-      internalID: -1580057846790951684
+      spriteID: 13489b14962ac5730800000000000000
+      internalID: 3989241942901359665
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: EuphemiaTalkingSpriteSheet_1
+      name: EuphemiaAnimationTalkingSpriteSheet_1
       rect:
         serializedVersion: 2
         x: 396
@@ -186,14 +186,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 59dd8d0cb697fc070800000000000000
-      internalID: 8128849356130934165
+      spriteID: ebd73abd50ab6fd10800000000000000
+      internalID: 2159117605693259198
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: EuphemiaTalkingSpriteSheet_2
+      name: EuphemiaAnimationTalkingSpriteSheet_2
       rect:
         serializedVersion: 2
         x: 792
@@ -208,14 +208,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 67a54ac74d85563d0800000000000000
-      internalID: -3214065089411523978
+      spriteID: 336a44b2882b1c1e0800000000000000
+      internalID: -2179264446759393741
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: EuphemiaTalkingSpriteSheet_3
+      name: EuphemiaAnimationTalkingSpriteSheet_3
       rect:
         serializedVersion: 2
         x: 1188
@@ -230,14 +230,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c7f6d6bd5f1e97500800000000000000
-      internalID: 394594888436248444
+      spriteID: 39586f8578c9d1300800000000000000
+      internalID: 224507661565461907
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: EuphemiaTalkingSpriteSheet_4
+      name: EuphemiaAnimationTalkingSpriteSheet_4
       rect:
         serializedVersion: 2
         x: 1584
@@ -252,14 +252,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: f7fd42fc7ba0f1980800000000000000
-      internalID: -8566116181664800897
+      spriteID: e5463410ce2030310800000000000000
+      internalID: 1369941924307493982
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: EuphemiaTalkingSpriteSheet_5
+      name: EuphemiaAnimationTalkingSpriteSheet_5
       rect:
         serializedVersion: 2
         x: 0
@@ -274,14 +274,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: c12c0f0486cb877a0800000000000000
-      internalID: -6379141716218166756
+      spriteID: fbddde76bcb1599f0800000000000000
+      internalID: -462432826299654721
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: EuphemiaTalkingSpriteSheet_6
+      name: EuphemiaAnimationTalkingSpriteSheet_6
       rect:
         serializedVersion: 2
         x: 396
@@ -296,14 +296,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 8f32ff20ac7faea70800000000000000
-      internalID: 8857164064183231480
+      spriteID: e8bae9b2202e5ad50800000000000000
+      internalID: 6748048115634187150
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: EuphemiaTalkingSpriteSheet_7
+      name: EuphemiaAnimationTalkingSpriteSheet_7
       rect:
         serializedVersion: 2
         x: 792
@@ -318,8 +318,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d2036ec1717f3c980800000000000000
-      internalID: -8519694391413690323
+      spriteID: 673320a70584db010800000000000000
+      internalID: 1206199785686709110
       vertices: []
       indices: 
       edges: []
@@ -328,7 +328,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: c1adcc10a6cb95949b3bff6c52c33145
+    spriteID: d1ed48ec03c289f49b6c99b28acd434b
     internalID: 0
     vertices: []
     indices: 
@@ -340,14 +340,14 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":2.0},"gridSpriteSize":{"x":396.0,"y":560.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      EuphemiaTalkingSpriteSheet_0: -1580057846790951684
-      EuphemiaTalkingSpriteSheet_1: 8128849356130934165
-      EuphemiaTalkingSpriteSheet_2: -3214065089411523978
-      EuphemiaTalkingSpriteSheet_3: 394594888436248444
-      EuphemiaTalkingSpriteSheet_4: -8566116181664800897
-      EuphemiaTalkingSpriteSheet_5: -6379141716218166756
-      EuphemiaTalkingSpriteSheet_6: 8857164064183231480
-      EuphemiaTalkingSpriteSheet_7: -8519694391413690323
+      EuphemiaAnimationTalkingSpriteSheet_0: 3989241942901359665
+      EuphemiaAnimationTalkingSpriteSheet_1: 2159117605693259198
+      EuphemiaAnimationTalkingSpriteSheet_2: -2179264446759393741
+      EuphemiaAnimationTalkingSpriteSheet_3: 224507661565461907
+      EuphemiaAnimationTalkingSpriteSheet_4: 1369941924307493982
+      EuphemiaAnimationTalkingSpriteSheet_5: -462432826299654721
+      EuphemiaAnimationTalkingSpriteSheet_6: 6748048115634187150
+      EuphemiaAnimationTalkingSpriteSheet_7: 1206199785686709110
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
