@@ -1,7 +1,9 @@
 using UnityEngine;
-using UnityEngine.UI;
+//using UnityEngine.UI;
 using Yarn.Unity;
 
+
+// this script is for definining the animation key words that will be used in yarn files
 public class Character : MonoBehaviour
 {
     // Needs to match the characterName from YarnSpinner so auto portait works!!

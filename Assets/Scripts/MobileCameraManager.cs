@@ -1,8 +1,10 @@
 //using System.Collections;
 //using Unity.VisualScripting;
+using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using Yarn.Unity;
 using ZXing;
 
 
@@ -32,7 +34,7 @@ public class MobileCameraManager : MonoBehaviour
         RotateImage();
         FlipImage();
         ResizeImage();
-        ScanQRCode();
+        ScanQRCode(backCam.GetPixels32(), backCam.width, backCam.height);
     }
 
 
@@ -78,13 +80,13 @@ public class MobileCameraManager : MonoBehaviour
         background.rectTransform.sizeDelta = new Vector2(imageWidth, imageHeight);
     }
 
-    private void ScanQRCode()
+    private void ScanQRCode(Color32[] colors, int width, int height)
     {
         // fallback if camera not found
         if (questFound) return;
         // Uses QRCode scan every 15 Frames to save energie
         if (Time.frameCount % 15 != 0) return;   
-        Result result = reader.Decode(backCam.GetPixels32(), backCam.width, backCam.height);
+        Result result = reader.Decode(colors, width, height);
         // fallback if no QR Code in the iamge
         if (result == null) return;             
 
@@ -109,11 +111,28 @@ public class MobileCameraManager : MonoBehaviour
                 StartQuest("Quest4");
                 break;
 
+
+
             default:
                 // Fallback if text is not in the list -> ignore it and keep scanning
                 return;
         }
 
+    }
+
+    [Test]
+    void TestThing()
+    {
+        // Arrange
+        Color32[] colors = { };
+        int width = 200;
+        int height = 200;
+
+        // Action
+        ScanQRCode(colors, width, height);
+
+        // Assert
+        Assert.AreEqual("euphemia-quest", GameState.activeQuest);
     }
 
     // remembers the quest and goes back to the MainScene

@@ -90,7 +90,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5200503859634698382, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: characterName
-      value: Jakob Fugger
+      value: JakobFu
       objectReference: {fileID: 0}
     - target: {fileID: 5538106488902016069, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_Controller

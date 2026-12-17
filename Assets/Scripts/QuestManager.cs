@@ -1,9 +1,11 @@
 using UnityEngine;
 using Yarn.Unity;
-using static QuestManager;
+//using static QuestManager;
 //using Lean.Touch;
 //using Yarn.Unity.Editor;
 
+
+// This script is saving all function string and triggering the dialoge if pressed on a icon!
 public class QuestManager : MonoBehaviour
 {
     [System.Serializable]
@@ -13,11 +15,13 @@ public class QuestManager : MonoBehaviour
         public GameObject questObject;
     }
 
-    public Quest[] quests = new Quest[4];
+    public Quest[] quests;
+    //public Quest[] quests = new Quest[4];
     public PortraitDisplayer portraitDisplayer;
 
     void Start()
     {
+        /*
         quests[0] = new Quest
         {
             questName = "Euphemia",
@@ -41,7 +45,7 @@ public class QuestManager : MonoBehaviour
             questName = "Quest4",
             questObject = gameObject
         };
-
+        */
 
         foreach (Quest quest in quests)
         {
@@ -59,7 +63,7 @@ public class QuestManager : MonoBehaviour
     [SerializeField] public GameObject ui;
     [SerializeField] public CanvasGroup linePresenter;
     //[SerializeField] CanvasGroup portrait;
-    int tapCount = 0;
+    
 
 
     async public void EuphemiaQuest()
@@ -70,37 +74,28 @@ public class QuestManager : MonoBehaviour
    
         ui.SetActive(false);
         linePresenter.blocksRaycasts = true;
-        tapCount++;
+        
 
         await dialogueRunner.GetComponent<DialogueRunner>().RunDialogue("Euphemia_Start");
 
         linePresenter.blocksRaycasts = false;
         ui.SetActive(true);
-
-        //else if (!dialogueRunner.GetComponent<DialogueRunner>().IsDialogueRunning && tapCount > 0)
-        //{
-        //    ui.SetActive(false);
-        //    linePresenter.blocksRaycasts = true;
-        //    ;
-
-        //    await dialogueRunner.GetComponent<DialogueRunner>().RunDialogue("quest1");
-        //    portraitDisplayer.HideAll();
-        //    linePresenter.blocksRaycasts = false;
-        //    ui.SetActive(true);
-        //}
+        //portraitDisplayer.HideAll();
     }
+
     async public void ArchitektQuest()
     {
         Debug.Log("Architekt wants to talk");
 
         ui.SetActive(false);
         linePresenter.blocksRaycasts = true;
-        tapCount++;
+        
 
         await dialogueRunner.GetComponent<DialogueRunner>().RunDialogue("Architekt_Start");
 
         linePresenter.blocksRaycasts = false;
         ui.SetActive(true);
+        portraitDisplayer.HideAll();
     }
     async public void JakobFuggerQuest()
     {
@@ -108,12 +103,13 @@ public class QuestManager : MonoBehaviour
 
         ui.SetActive(false);
         linePresenter.blocksRaycasts = true;
-        tapCount++;
+       
 
         await dialogueRunner.GetComponent<DialogueRunner>().RunDialogue("Fugger_Start");
 
         linePresenter.blocksRaycasts = false;
         ui.SetActive(true);
+        portraitDisplayer.HideAll();
     }
     async public void JosefIgelQuest()
     {
@@ -121,11 +117,12 @@ public class QuestManager : MonoBehaviour
 
         ui.SetActive(false);
         linePresenter.blocksRaycasts = true;
-        tapCount++;
+      
 
         await dialogueRunner.GetComponent<DialogueRunner>().RunDialogue("Igel_Start");
 
         linePresenter.blocksRaycasts = false;
         ui.SetActive(true);
+        portraitDisplayer.HideAll();
     }
 }

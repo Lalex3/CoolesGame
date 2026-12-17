@@ -133,7 +133,7 @@ GameObject:
   - component: {fileID: 49765998}
   - component: {fileID: 49765997}
   m_Layer: 1
-  m_Name: quest4
+  m_Name: JosefIgIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1438,7 +1438,7 @@ GameObject:
   - component: {fileID: 966042848}
   - component: {fileID: 966042847}
   m_Layer: 1
-  m_Name: Quest3
+  m_Name: JakobFuIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2240,7 +2240,7 @@ GameObject:
   - component: {fileID: 1751727587}
   - component: {fileID: 1751727586}
   m_Layer: 1
-  m_Name: ArchitektIcon
+  m_Name: JosefDoIcon
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4063,9 +4063,9 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 327444877}
+  - {fileID: 1999947963}
   - {fileID: 484904133}
   - {fileID: 846213721}
-  - {fileID: 1999947963}
   - {fileID: 1561127617}
   - {fileID: 7985477254902710853}
   - {fileID: 1137356719}

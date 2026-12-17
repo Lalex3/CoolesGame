@@ -3,7 +3,7 @@ using UnityEngine.SceneManagement;
 
 
 
-public class StartMenuManager : MonoBehaviour
+public class StartMenuUI : MonoBehaviour
 {
    public void OnStartClick()
     {

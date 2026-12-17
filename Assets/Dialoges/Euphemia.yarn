@@ -36,10 +36,13 @@ title: Euphemia_Start
     Euphemia: Ach, das ist herzallerliebst. Doch nun spute dich und finde mein Brautkleid!
     <<set $EuphemiaAccepted to true>>
     <<set $EuphemiaTalked to true>>
+    <<hide Euphemia>>
   -> Leider geht das nicht.
     Euphemia: Ja ist das denn zu glauben? Du kannst es dir ja nochmal überlegen und ich warte hier.
     <<set $EuphemiaTalked to true>>
+    <<hide Euphemia>>
 <<endif>>
+<<hide Euphemia>>
 ===
 
 title: Euphemia_Talked
@@ -51,8 +54,11 @@ Euphemia: Doch warte erst, bis ich mein wunderschönes Brautkleid trage. Bitte s
   -> Natürlich helfe ich!
     <<set $EuphemiaAccepted = true>>
     Euphemia: Ach, das ist herzallerliebst. Doch nun spute dich und finde mein Brautkleid!
+    <<hide Euphemia>>
   -> Leider geht das nicht.
     Euphemia: Ja ist das denn zu glauben? Du kannst es dir ja nochmal überlegen und ich warte hier.
+    <<hide Euphemia>>
+<<hide Euphemia>>
 ===
 
 title: Euphemia_Accepted
@@ -60,6 +66,7 @@ title: Euphemia_Accepted
 <<animation Euphemia Talk>>
 Euphemia: Da bist du ja wieder. Hast du denn mein Brautkleid schon gefunden? 
 Euphemia: Es befindet sich sicherlich an einem Ort, wo man es wunderbar betrachten kann.
+<<hide Euphemia>>
 ===
 
 title: Euphemia_Frage1
@@ -71,11 +78,15 @@ Euphemia: Es ist so schön wie zuvor, doch das ist nicht mehr mein Brautkleid. W
 <<animation Euphemia Idle>>
   -> Dein Brautkleid wurde in ein Messgewand umgearbeitet.
     <<set $EuphemiaAnswered = true>>
+    <<hide Euphemia>>
     <<jump Euphemia_Frage2>>
   -> Dein Brautkleid wurde für eine andere Gräfin umgearbeitet.
+    <<hide Euphemia>>
     <<jump Euphemia_FalscheAntwort>>
   -> Dein Brautkleid wurde gestohlen und anschließend verändert.
+    <<hide Euphemia>>
     <<jump Euphemia_FalscheAntwort>>
+<<hide Euphemia>>
 ===
 
 title: Euphemia_Frage2
@@ -84,6 +95,7 @@ title: Euphemia_Frage2
 Euphemia: Es wurde in ein Messgewand umgenäht? Das kann doch nicht sein. Wer hat es gewagt mein schönes Brautkleid zu verändern! Und was soll überhaupt ein Messgewand sein?
 <<animation Euphemia Idle>>
   -> Ein Messgewand wurde als Ausrüstung für Köche genutzt.
+    <<hide Euphemia>>
     <<jump Euphemia_FalscheAntwort>>
   -> Es wurde lange Zeit von Pfarrern als Hochzeitsgewand getragen.
     <<set $EuphemiaFinished = true>>
@@ -96,13 +108,16 @@ Euphemia: Es wurde in ein Messgewand umgenäht? Das kann doch nicht sein. Wer ha
     Euphemia: Ach, du möchtest wissen wo sich die anderen Puppen aufhalten? 
     Euphemia: Na da kann ich dir helfen. Doch ich kenne ihre Verstecke nicht genau. Doch ich zweifle nicht daran, dass du auch sie finden wirst.
   -> Das Messgewand diente als Maßstab, um Kleidung herzustellen.
+    <<hide Euphemia>>
     <<jump Euphemia_FalscheAntwort>>
+<<hide Euphemia>>
 ===
 
 title: Euphemia_FalscheAntwort
 ---
 <<animation Euphemia Talk>>
 Euphemia: Bist du dir sicher? Das glaube ich nicht.
+<<hide Euphemia>>
 ===
 
 title: Euphemia_Ende
@@ -122,4 +137,5 @@ Euphemia: Alles stattliche Männer, doch auch sie drohten mit einer Plünderung 
 Euphemia: Der General Jean Victor Tharraeau erdreistete sich und sperrte mich und mein Brüderchen für einige Zeit ein und bedrohte die Stadt mit seinen Soldaten.
 Euphemia: Doch glücklicherweise zogen sie nach einiger Zeit ab und so gelang es uns mit allen drei Generälen zurechtzukommen.
 Euphemia: Dadurch konnte Weißenhorn einer Plünderung oder gar Zerstörung entgehen. 
+<<hide Euphemia>>
 ===
