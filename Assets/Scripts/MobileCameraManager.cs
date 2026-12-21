@@ -80,7 +80,7 @@ public class MobileCameraManager : MonoBehaviour
         background.rectTransform.sizeDelta = new Vector2(imageWidth, imageHeight);
     }
 
-    private void ScanQRCode(Color32[] colors, int width, int height)
+    public void ScanQRCode(Color32[] colors, int width, int height)
     {
         // fallback if camera not found
         if (questFound) return;
@@ -112,28 +112,15 @@ public class MobileCameraManager : MonoBehaviour
                 break;
 
 
-
+            // Fallback if text is not in the list -> ignore it and keep scanning
             default:
-                // Fallback if text is not in the list -> ignore it and keep scanning
+                Debug.Log("QR Code has invalid Quest String. String is: " + text);
                 return;
         }
 
     }
 
-    [Test]
-    void TestThing()
-    {
-        // Arrange
-        Color32[] colors = { };
-        int width = 200;
-        int height = 200;
 
-        // Action
-        ScanQRCode(colors, width, height);
-
-        // Assert
-        Assert.AreEqual("euphemia-quest", GameState.activeQuest);
-    }
 
     // remembers the quest and goes back to the MainScene
     void StartQuest(string questName)

@@ -8,7 +8,7 @@ public class GameState : MonoBehaviour
 
     // runs automatically once at every game start
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
-    static void ResetData()
+    public static void ResetData()
     {
         activeQuest = "";
     }
