@@ -4011,7 +4011,7 @@ MonoBehaviour:
   - {fileID: 0}
   verboseLogging: 1
   autoStart: 0
-  startNode: Start
+  startNode: Puppenspieler_Start
   runSelectedOptionAsLine: 0
   allowOptionFallthrough: 1
 --- !u!114 &8635081094000801873

@@ -22,7 +22,7 @@ public class QuestManager : MonoBehaviour
     //public Quest[] quests = new Quest[4];
     public PortraitDisplayer portraitDisplayer;
 
-    void Start()
+    async void Start()
     {
         /*
         quests[0] = new Quest
@@ -48,7 +48,19 @@ public class QuestManager : MonoBehaviour
             questName = "JosefIgQuest",
             questObject = gameObject
         };
-       */ 
+       */
+        if (GameState.introScene == false)
+        {
+            GameState.introScene = true;
+            ui.SetActive(false);
+            linePresenter.blocksRaycasts = true;
+
+
+            await dialogueRunner.GetComponent<DialogueRunner>().RunDialogue("Puppenspieler_Start");
+
+            linePresenter.blocksRaycasts = false;
+            ui.SetActive(true);
+        }
 
 
         // gets the activeQuest from Game State and make it the same as questName here 

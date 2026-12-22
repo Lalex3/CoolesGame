@@ -23,13 +23,13 @@ public class MobileCameraManager : MonoBehaviour
 
     // Varibles for qr-code scanner
     private BarcodeReader reader = new BarcodeReader();   
-    private bool questFound = false;
-    private bool itemFound = false;
+
 
 
     void Update()
     {
         // Only run when the camera is on and delivers a real image
+        // fallback if camera not found
         if (backCam == null || !backCam.isPlaying || backCam.width < 100) return;
 
         RotateImage();
@@ -83,8 +83,7 @@ public class MobileCameraManager : MonoBehaviour
 
     public void ScanQRCode(Color32[] colors, int width, int height)
     {
-        // fallback if camera not found
-        if (questFound) return;
+
         // Uses QRCode scan every 15 Frames to save energie
         if (Time.frameCount % 15 != 0) return;   
         Result result = reader.Decode(colors, width, height);
@@ -140,7 +139,6 @@ public class MobileCameraManager : MonoBehaviour
     // remembers the quest and goes back to the MainScene
     void StartQuest(string questName)
     {
-        questFound = true;
         GameState.activeQuest.Add(questName);
         Debug.Log("Quest started: " + questName);
         OnBackClick();   
@@ -149,7 +147,6 @@ public class MobileCameraManager : MonoBehaviour
     // remembers the object and goes back
     void FoundItem(string itemName)
     {
-        itemFound = true;
         GameState.foundItem.Add(itemName);
 
         Debug.Log("Found Item:" + itemName);

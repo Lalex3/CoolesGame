@@ -13,7 +13,7 @@ public class GameState : MonoBehaviour
 
     public static HashSet<string> foundItem = new HashSet<string>();
 
-
+    public static bool introScene = false;
 
 
     public static GameState instance;
