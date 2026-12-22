@@ -34,11 +34,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1390466326184716479, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 1910.2045
+      value: 482
       objectReference: {fileID: 0}
     - target: {fileID: 1390466326184716479, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 3429
+      value: 683
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390466326184716479, guid: 01c3ea154626774429b5d246324ff045, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1390466326184716479, guid: 01c3ea154626774429b5d246324ff045, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.4
       objectReference: {fileID: 0}
     - target: {fileID: 1390466326184716479, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_LocalPosition.x
@@ -70,11 +78,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1390466326184716479, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 0
+      value: 16
       objectReference: {fileID: 0}
     - target: {fileID: 1390466326184716479, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -128.6
+      value: -191
       objectReference: {fileID: 0}
     - target: {fileID: 1390466326184716479, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -99,7 +107,7 @@ PrefabInstance:
     - target: {fileID: 8080085959787217397, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 8375534633820680055, guid: 7fb8c4607db6ec24c801ac02fb72359c, type: 3}
+      objectReference: {fileID: 1110957503, guid: 81423c3e937685e4ca29e58adbfafee6, type: 3}
     - target: {fileID: 8164603275360451015, guid: 01c3ea154626774429b5d246324ff045, type: 3}
       propertyPath: m_Name
       value: PuppetMasterPortrait
