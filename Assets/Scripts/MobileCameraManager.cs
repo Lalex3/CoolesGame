@@ -1,5 +1,3 @@
-//using System.Collections;
-//using Unity.VisualScripting;
 using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -7,6 +5,8 @@ using UnityEngine.UI;
 using Yarn.Unity;
 using ZXing;
 
+
+// show Camera on Texture, Trigger guest if QR Code scanned
 
 public class MobileCameraManager : MonoBehaviour
 {
@@ -24,6 +24,7 @@ public class MobileCameraManager : MonoBehaviour
     // Varibles for qr-code scanner
     private BarcodeReader reader = new BarcodeReader();   
     private bool questFound = false;
+    private bool itemFound = false;
 
 
     void Update()
@@ -112,6 +113,12 @@ public class MobileCameraManager : MonoBehaviour
                 break;
 
 
+            // Scann Case if its a item
+            case "EuphemiaItem":
+                FoundItem("itemEu");
+                break;
+
+
             // Fallback if text is not in the list -> ignore it and keep scanning
             default:
                 Debug.Log("QR Code has invalid Quest String. String is: " + text);
@@ -126,13 +133,20 @@ public class MobileCameraManager : MonoBehaviour
     void StartQuest(string questName)
     {
         questFound = true;
-        GameState.activeQuest = questName;
+        GameState.activeQuest.Add(questName);
         Debug.Log("Quest started: " + questName);
         OnBackClick();   
     }
 
+    // remembers the object and goes back
+    void FoundItem(string itemName)
+    {
+        itemFound = true;
+        GameState.foundItem = itemName;
 
-
+        Debug.Log("Found Item:" + itemName);
+        OnBackClick();
+    }
 
     public void OpenCamera()
     {

@@ -12,6 +12,8 @@ public class QuestManager : MonoBehaviour
     public class Quest
     {
         public string questName;
+
+        public string foundItem;
         public GameObject questObject;
     }
 
@@ -47,9 +49,12 @@ public class QuestManager : MonoBehaviour
         };
         */
 
+
+        // gets the activeQuest from Game State and make it the same as questName here 
         foreach (Quest quest in quests)
         {
-            bool isActive = quest.questName == GameState.activeQuest;
+            bool isActive = GameState.activeQuest.Contains(quest.questName);
+            
             quest.questObject.SetActive(isActive);
         }
 
@@ -71,7 +76,13 @@ public class QuestManager : MonoBehaviour
         Debug.Log("Euphemia wants to talk");
 
         //if (!dialogueRunner.GetComponent<DialogueRunner>().IsDialogueRunning && tapCount == 0)
-   
+       if ("itemEu" == GameState.foundItem) 
+       {
+            dialogueRunner.VariableStorage.SetValue("$EuphemiaScanned", true);
+            
+            //return;
+       }
+
         ui.SetActive(false);
         linePresenter.blocksRaycasts = true;
         
@@ -125,4 +136,7 @@ public class QuestManager : MonoBehaviour
         ui.SetActive(true);
         portraitDisplayer.HideAll();
     }
+
+
+
 }
