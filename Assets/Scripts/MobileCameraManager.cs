@@ -117,7 +117,15 @@ public class MobileCameraManager : MonoBehaviour
             case "EuphemiaItem":
                 FoundItem("itemEu");
                 break;
-
+            case "JosefDossenbergerItem":
+                FoundItem("itemJoD");
+                break;
+            case "JakobFuggerItem":
+                FoundItem("itemJaF");
+                break;
+            case "JosefIgelItem":
+                FoundItem("itemJoI");
+                break;
 
             // Fallback if text is not in the list -> ignore it and keep scanning
             default:
