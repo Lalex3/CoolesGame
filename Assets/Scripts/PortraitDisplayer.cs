@@ -23,6 +23,7 @@ public class PortraitDisplayer: MonoBehaviour
 
     
     // saves every existing characterPrefab into a list
+    // Das Funktioniert nicht !!!
     List<Character> currentPrefabs = new List<Character>();
     
 

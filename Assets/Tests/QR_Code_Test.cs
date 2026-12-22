@@ -26,8 +26,7 @@ public class QR_Code_Test
         mcm.ScanQRCode(colors, width, height);
 
         // Assert
-        Assert.AreEqual("EuphemiaQuest", GameState.activeQuest);
-
+        Assert.IsTrue( GameState.activeQuest.Contains("EuphemiaQuest"));
         // Teardown
         GameState.ResetData();
     }

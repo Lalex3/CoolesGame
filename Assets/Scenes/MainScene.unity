@@ -1805,6 +1805,10 @@ MonoBehaviour:
   portaitPosition: {fileID: 582546397}
   characterPrefabs:
   - {fileID: 5200503859634698382, guid: 01c3ea154626774429b5d246324ff045, type: 3}
+  - {fileID: 4855598526437013817, guid: 1a112fb053f67974fa601030007245e3, type: 3}
+  - {fileID: 4554064095359240743, guid: d6d87d87d15f64c4d892d5b1ace74a4e, type: 3}
+  - {fileID: 5022308840222610927, guid: 19473c220b3f82d478f3f67adcf60c14, type: 3}
+  - {fileID: 6957215991425065789, guid: 40f0c8c99b8be1d46b84ffb55f448158, type: 3}
 --- !u!1 &1208825163
 GameObject:
   m_ObjectHideFlags: 0
@@ -2067,11 +2071,11 @@ MonoBehaviour:
   quests:
   - questName: EuphemiaQuest
     questObject: {fileID: 209984038}
-  - questName: ArchitektQuest
+  - questName: JosefDoQuest
     questObject: {fileID: 1751727583}
-  - questName: Quest3
+  - questName: JakobFuQuest
     questObject: {fileID: 966042844}
-  - questName: Quest4
+  - questName: JosefIgQuest
     questObject: {fileID: 49765994}
   portraitDisplayer: {fileID: 0}
   mainUi: {fileID: 1999947962}
@@ -2338,8 +2342,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1561127616}
-        m_TargetAssemblyTypeName: QuestManager, Assembly-CSharp
-        m_MethodName: ArchitektQuest
+        m_TargetAssemblyTypeName: QuestManager, Scripts
+        m_MethodName: JosefDossenbergerQuest
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

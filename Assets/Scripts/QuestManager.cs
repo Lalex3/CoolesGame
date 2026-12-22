@@ -13,7 +13,8 @@ public class QuestManager : MonoBehaviour
     {
         public string questName;
 
-        public string foundItem;
+        // brauch ich diese variable??
+        //public string foundItem;
         public GameObject questObject;
     }
 
@@ -26,28 +27,28 @@ public class QuestManager : MonoBehaviour
         /*
         quests[0] = new Quest
         {
-            questName = "Euphemia",
+            questName = "EuphemiaQuest",
             questObject = gameObject
         };
 
         quests[1] = new Quest
         {
-            questName = "Architekt",
+            questName = "JosefDoQuest",
             questObject = gameObject
         };
 
         quests[2] = new Quest
         {
-            questName = "Quest3",
+            questName = "JakobFuQuest",
             questObject = gameObject
         };
 
         quests[3] = new Quest
         {
-            questName = "Quest4",
+            questName = "JosefIgQuest",
             questObject = gameObject
         };
-        */
+       */ 
 
 
         // gets the activeQuest from Game State and make it the same as questName here 
@@ -93,9 +94,9 @@ public class QuestManager : MonoBehaviour
         //portraitDisplayer.HideAll();
     }
 
-    async public void ArchitektQuest()
+    async public void JosefDossenbergerQuest()
     {
-        Debug.Log("Architekt wants to talk");
+        Debug.Log("Dossenberger wants to talk");
 
         ui.SetActive(false);
         linePresenter.blocksRaycasts = true;
@@ -105,7 +106,7 @@ public class QuestManager : MonoBehaviour
 
         linePresenter.blocksRaycasts = false;
         ui.SetActive(true);
-        portraitDisplayer.HideAll();
+        //portraitDisplayer.HideAll();
     }
     async public void JakobFuggerQuest()
     {
@@ -119,7 +120,7 @@ public class QuestManager : MonoBehaviour
 
         linePresenter.blocksRaycasts = false;
         ui.SetActive(true);
-        portraitDisplayer.HideAll();
+        //portraitDisplayer.HideAll();
     }
     async public void JosefIgelQuest()
     {
@@ -133,7 +134,7 @@ public class QuestManager : MonoBehaviour
 
         linePresenter.blocksRaycasts = false;
         ui.SetActive(true);
-        portraitDisplayer.HideAll();
+        //portraitDisplayer.HideAll();
     }
 
 

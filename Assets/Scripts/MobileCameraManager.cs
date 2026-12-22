@@ -100,16 +100,16 @@ public class MobileCameraManager : MonoBehaviour
                 StartQuest("EuphemiaQuest");
                 break;
 
-            case "Architekt":
-                StartQuest("ArchitektQuest");
+            case "JosefDossenberger":
+                StartQuest("JosefDoQuest");
                 break;
 
-            case "Quest3":
-                StartQuest("Quest3");
+            case "JakobFugger":
+                StartQuest("JakobFuQuest");
                 break;
 
-            case "Quest4":
-                StartQuest("Quest4");
+            case "JosefIgel":
+                StartQuest("JosefIgQuest");
                 break;
 
 
