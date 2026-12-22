@@ -1,31 +1,43 @@
 fileFormatVersion: 2
-guid: 7fb8c4607db6ec24c801ac02fb72359c
+guid: 1be38560628364047a27aabd1e016efe
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8375534633820680055
-    second: PuppenspielerTalkingSpriteSheet_0
+      213: 1120351861906718250
+    second: EuphemiaIdleSpriteSheet_0
   - first:
-      213: 6729748086054439943
-    second: PuppenspielerTalkingSpriteSheet_1
+      213: 2033927784924647307
+    second: EuphemiaIdleSpriteSheet_1
   - first:
-      213: -4238881381748320560
-    second: PuppenspielerTalkingSpriteSheet_2
+      213: 4596072554922909714
+    second: EuphemiaIdleSpriteSheet_2
   - first:
-      213: -4200922675946543381
-    second: PuppenspielerTalkingSpriteSheet_3
+      213: 9193551898492168599
+    second: EuphemiaIdleSpriteSheet_3
   - first:
-      213: 1414395022371409416
-    second: PuppenspielerTalkingSpriteSheet_4
+      213: 4982286655355192318
+    second: EuphemiaIdleSpriteSheet_4
   - first:
-      213: 537446556325130078
-    second: PuppenspielerTalkingSpriteSheet_5
+      213: 4510060798379503978
+    second: EuphemiaIdleSpriteSheet_5
   - first:
-      213: 8213724352296743781
-    second: PuppenspielerTalkingSpriteSheet_6
+      213: -3120328462365359807
+    second: EuphemiaIdleSpriteSheet_6
   - first:
-      213: 6568029810983075598
-    second: PuppenspielerTalkingSpriteSheet_7
+      213: 2762121297041088860
+    second: EuphemiaIdleSpriteSheet_7
+  - first:
+      213: 6686205370983656167
+    second: EuphemiaIdleSpriteSheet_8
+  - first:
+      213: -5645035066862276158
+    second: EuphemiaIdleSpriteSheet_9
+  - first:
+      213: 8819102562103286649
+    second: EuphemiaIdleSpriteSheet_10
+  - first:
+      213: -8480868327867683272
+    second: EuphemiaIdleSpriteSheet_11
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -149,177 +161,265 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: PuppenspielerTalkingSpriteSheet_0
+      name: EuphemiaAnimationIdleSpriteSheet_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 560
-        width: 396
-        height: 560
+        y: 7016
+        width: 2480
+        height: 3508
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 77fecdcbf50eb3470800000000000000
-      internalID: 8375534633820680055
+      spriteID: 10b58eff6076d2a4b8f558cf94657f7f
+      internalID: 54794621
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PuppenspielerTalkingSpriteSheet_1
+      name: EuphemiaAnimationIdleSpriteSheet_1
       rect:
         serializedVersion: 2
-        x: 396
-        y: 560
-        width: 396
-        height: 560
+        x: 2480
+        y: 7016
+        width: 2480
+        height: 3508
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 70cc3218a3ed46d50800000000000000
-      internalID: 6729748086054439943
+      spriteID: e8b8e05dd6129e740ab0bedaf3af567d
+      internalID: 1838048780
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PuppenspielerTalkingSpriteSheet_2
+      name: EuphemiaAnimationIdleSpriteSheet_2
       rect:
         serializedVersion: 2
-        x: 792
-        y: 560
-        width: 396
-        height: 560
+        x: 4960
+        y: 7016
+        width: 2480
+        height: 3508
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 0d6dfd387d77c25c0800000000000000
-      internalID: -4238881381748320560
+      spriteID: ecd11f6b11b4724489f0e0eb2b4e3740
+      internalID: 2079440885
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PuppenspielerTalkingSpriteSheet_3
+      name: EuphemiaAnimationIdleSpriteSheet_3
       rect:
         serializedVersion: 2
-        x: 1188
-        y: 560
-        width: 396
-        height: 560
+        x: 7440
+        y: 7016
+        width: 2480
+        height: 3508
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: be6a25b651353b5c0800000000000000
-      internalID: -4200922675946543381
+      spriteID: d13c6d9997f9a9f45807cceb735d28d7
+      internalID: -1451875082
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PuppenspielerTalkingSpriteSheet_4
+      name: EuphemiaAnimationIdleSpriteSheet_4
       rect:
         serializedVersion: 2
-        x: 1584
-        y: 560
-        width: 396
-        height: 560
+        x: 0
+        y: 3508
+        width: 2480
+        height: 3508
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 80e478077c0f0a310800000000000000
-      internalID: 1414395022371409416
+      spriteID: 0d5d8203c6e56694295e129630c344ff
+      internalID: 959950789
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PuppenspielerTalkingSpriteSheet_5
+      name: EuphemiaAnimationIdleSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 3508
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06952ca900cb90447bd05decf7b4706e
+      internalID: -239697644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EuphemiaAnimationIdleSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 4960
+        y: 3508
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d134cbeb766d644db9f538ec4a71b72
+      internalID: -1127457825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EuphemiaAnimationIdleSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 3508
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95e5f02c0a3a1674b9b38602474c58c5
+      internalID: 669286982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EuphemiaAnimationIdleSpriteSheet_8
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 396
-        height: 560
+        width: 2480
+        height: 3508
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e5f2483abc4657700800000000000000
-      internalID: 537446556325130078
+      spriteID: 42b291b16d6a0bc42b59ac779a071b26
+      internalID: 357667361
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PuppenspielerTalkingSpriteSheet_6
+      name: EuphemiaAnimationIdleSpriteSheet_9
       rect:
         serializedVersion: 2
-        x: 396
+        x: 2480
         y: 0
-        width: 396
-        height: 560
+        width: 2480
+        height: 3508
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5637f9db7c20df170800000000000000
-      internalID: 8213724352296743781
+      spriteID: c7eda796ac9bd9446986e8b726a8cc5f
+      internalID: -594190310
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: PuppenspielerTalkingSpriteSheet_7
+      name: EuphemiaAnimationIdleSpriteSheet_10
       rect:
         serializedVersion: 2
-        x: 792
+        x: 4960
         y: 0
-        width: 396
-        height: 560
+        width: 2480
+        height: 3508
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: e0f72dd6054562b50800000000000000
-      internalID: 6568029810983075598
+      spriteID: 7d4e82929aef58e448cc45ec56922bcb
+      internalID: 1967866275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EuphemiaAnimationIdleSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 0
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c62cde78b13953044869d27b52e5537b
+      internalID: -2064438634
       vertices: []
       indices: 
       edges: []
@@ -328,7 +428,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 043f909e4f765d8449dffa4ac456829b
+    spriteID: 389d60ffb4b3eae4c8a16d964f2794e4
     internalID: 0
     vertices: []
     indices: 
@@ -338,16 +438,20 @@ TextureImporter:
     spriteCustomMetadata:
       entries:
       - key: SpriteEditor.SliceSettings
-        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":2.0},"gridSpriteSize":{"x":396.0,"y":560.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":2480.0,"y":3508.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      PuppenspielerTalkingSpriteSheet_0: 8375534633820680055
-      PuppenspielerTalkingSpriteSheet_1: 6729748086054439943
-      PuppenspielerTalkingSpriteSheet_2: -4238881381748320560
-      PuppenspielerTalkingSpriteSheet_3: -4200922675946543381
-      PuppenspielerTalkingSpriteSheet_4: 1414395022371409416
-      PuppenspielerTalkingSpriteSheet_5: 537446556325130078
-      PuppenspielerTalkingSpriteSheet_6: 8213724352296743781
-      PuppenspielerTalkingSpriteSheet_7: 6568029810983075598
+      EuphemiaAnimationIdleSpriteSheet_0: 54794621
+      EuphemiaAnimationIdleSpriteSheet_1: 1838048780
+      EuphemiaAnimationIdleSpriteSheet_10: 1967866275
+      EuphemiaAnimationIdleSpriteSheet_11: -2064438634
+      EuphemiaAnimationIdleSpriteSheet_2: 2079440885
+      EuphemiaAnimationIdleSpriteSheet_3: -1451875082
+      EuphemiaAnimationIdleSpriteSheet_4: 959950789
+      EuphemiaAnimationIdleSpriteSheet_5: -239697644
+      EuphemiaAnimationIdleSpriteSheet_6: -1127457825
+      EuphemiaAnimationIdleSpriteSheet_7: 669286982
+      EuphemiaAnimationIdleSpriteSheet_8: 357667361
+      EuphemiaAnimationIdleSpriteSheet_9: -594190310
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

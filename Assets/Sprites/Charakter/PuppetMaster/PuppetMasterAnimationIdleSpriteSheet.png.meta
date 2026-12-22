@@ -1,0 +1,489 @@
+fileFormatVersion: 2
+guid: 81423c3e937685e4ca29e58adbfafee6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5070463587972066425
+    second: PuppenspielerIdleSpriteSheet_0
+  - first:
+      213: -8493011283591778896
+    second: PuppenspielerIdleSpriteSheet_1
+  - first:
+      213: 5804060991049668176
+    second: PuppenspielerIdleSpriteSheet_2
+  - first:
+      213: -787343048401136630
+    second: PuppenspielerIdleSpriteSheet_3
+  - first:
+      213: 7339370321703310078
+    second: PuppenspielerIdleSpriteSheet_4
+  - first:
+      213: -5580272122577878584
+    second: PuppenspielerIdleSpriteSheet_5
+  - first:
+      213: -411902940954501586
+    second: PuppenspielerIdleSpriteSheet_6
+  - first:
+      213: -6138845510629065626
+    second: PuppenspielerIdleSpriteSheet_7
+  - first:
+      213: 1611691557037679122
+    second: PuppenspielerIdleSpriteSheet_8
+  - first:
+      213: -1847204310648221015
+    second: PuppenspielerIdleSpriteSheet_9
+  - first:
+      213: 3699067026901836406
+    second: PuppenspielerIdleSpriteSheet_10
+  - first:
+      213: -8938478300255072953
+    second: PuppenspielerIdleSpriteSheet_11
+  - first:
+      213: 2507214588880448931
+    second: PuppenspielerIdleSpriteSheet_12
+  - first:
+      213: 4556951080063558363
+    second: PuppenspielerIdleSpriteSheet_13
+  - first:
+      213: 5503237305861177495
+    second: PuppenspielerIdleSpriteSheet_14
+  - first:
+      213: -858488569610928438
+    second: PuppenspielerIdleSpriteSheet_15
+  - first:
+      213: 2546477473298017329
+    second: PuppenspielerIdleSpriteSheet_16
+  - first:
+      213: 2019238146922218132
+    second: PuppenspielerIdleSpriteSheet_17
+  - first:
+      213: 7292787673412736207
+    second: PuppenspielerIdleSpriteSheet_18
+  - first:
+      213: -6052275306475572448
+    second: PuppenspielerIdleSpriteSheet_19
+  - first:
+      213: 7568118530119778609
+    second: PuppenspielerIdleSpriteSheet_20
+  - first:
+      213: -2101032821412212616
+    second: PuppenspielerIdleSpriteSheet_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7016
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 157aa00f819a4b44398162da511c20f9
+      internalID: 1110957503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_1
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 7016
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1df9ebfbe5f0734cb67d72787f1a1f6
+      internalID: -763771191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_2
+      rect:
+        serializedVersion: 2
+        x: 4960
+        y: 7016
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce96254a84a73cc4e9f70d7e95e6c3ae
+      internalID: 1456217643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_3
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 7016
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8987690a54ab8c4d99c42e8f245a85d
+      internalID: 1056681410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3508
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda414ebd1fa6d24aa2fe5eba20f958f
+      internalID: -792341567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_5
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 3508
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03a5ede272b0c5d4681d790c709e0536
+      internalID: 869244942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_6
+      rect:
+        serializedVersion: 2
+        x: 4960
+        y: 3508
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 586814fb887250548868e469c5fd26e9
+      internalID: 1631621573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_7
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 3508
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 941648600546df745a0fee42cc393708
+      internalID: -2133819400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 890446bfc5563c44699741e90f88c289
+      internalID: 2138886634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_9
+      rect:
+        serializedVersion: 2
+        x: 2480
+        y: 0
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf6853d74b80c474fa6616a48e85e2ef
+      internalID: -411575992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_10
+      rect:
+        serializedVersion: 2
+        x: 4960
+        y: 0
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a33cec24ccb85c34d812c773a8e4d3e5
+      internalID: 1852535205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PuppetMasterAnimationIdleSpriteSheet_11
+      rect:
+        serializedVersion: 2
+        x: 7440
+        y: 0
+        width: 2480
+        height: 3508
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b46b9d6b0130d934fb6119fcb83b6684
+      internalID: -823129993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 382e9d592d37aa045b061e98bc23223f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":2480.0,"y":3508.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      PuppetMasterAnimationIdleSpriteSheet_0: 1110957503
+      PuppetMasterAnimationIdleSpriteSheet_1: -763771191
+      PuppetMasterAnimationIdleSpriteSheet_10: 1852535205
+      PuppetMasterAnimationIdleSpriteSheet_11: -823129993
+      PuppetMasterAnimationIdleSpriteSheet_2: 1456217643
+      PuppetMasterAnimationIdleSpriteSheet_3: 1056681410
+      PuppetMasterAnimationIdleSpriteSheet_4: -792341567
+      PuppetMasterAnimationIdleSpriteSheet_5: 869244942
+      PuppetMasterAnimationIdleSpriteSheet_6: 1631621573
+      PuppetMasterAnimationIdleSpriteSheet_7: -2133819400
+      PuppetMasterAnimationIdleSpriteSheet_8: 2138886634
+      PuppetMasterAnimationIdleSpriteSheet_9: -411575992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
