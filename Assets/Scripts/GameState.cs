@@ -11,7 +11,8 @@ public class GameState : MonoBehaviour
 
     public static HashSet<string> activeQuest = new HashSet<string>();
 
-    public static string foundItem = "";
+    public static HashSet<string> foundItem = new HashSet<string>();
+
 
 
 
@@ -28,7 +29,7 @@ public class GameState : MonoBehaviour
     public static void ResetData()
     {
         activeQuest.Clear();
-        foundItem = "";
+        foundItem.Clear();
     }
 
     /*

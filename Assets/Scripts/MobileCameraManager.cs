@@ -142,7 +142,7 @@ public class MobileCameraManager : MonoBehaviour
     void FoundItem(string itemName)
     {
         itemFound = true;
-        GameState.foundItem = itemName;
+        GameState.foundItem.Add(itemName);
 
         Debug.Log("Found Item:" + itemName);
         OnBackClick();

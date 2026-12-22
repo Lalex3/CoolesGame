@@ -76,11 +76,10 @@ public class QuestManager : MonoBehaviour
         Debug.Log("Euphemia wants to talk");
 
         //if (!dialogueRunner.GetComponent<DialogueRunner>().IsDialogueRunning && tapCount == 0)
-       if ("itemEu" == GameState.foundItem) 
+       if ( GameState.foundItem.Contains("itemEu")) 
        {
             dialogueRunner.VariableStorage.SetValue("$EuphemiaScanned", true);
             
-            //return;
        }
 
         ui.SetActive(false);
